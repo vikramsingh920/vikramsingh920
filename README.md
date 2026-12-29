@@ -20,12 +20,10 @@
 
 I'm a B.Tech student at IIT (BHU), Varanasi who enjoys building full-stack and machine learning applications and learning how good software is made.
 
-- 🔭 Currently working on [**Industrial Predictive Maintenance**](https://github.com/vikramsingh920/industrial-predictive-maintenance)
-- 🚀 Building [**RunTrack**](https://github.com/vikramsingh920/runtrack), an Android running tracker
+
 - 💻 Interested in **Full Stack Development, AI/ML, Deep Learning & Open Source**
 - 🌱 Learning **deep learning and software engineering fundamentals**
-- 🎯 Aiming for **Google Summer of Code 2027**
-- 🤝 Open to **AI/ML and software development internships**
+
 
 ---
 
