@@ -2,8 +2,8 @@
 <style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;fill:#59636e}.title{font-size:15px;font-weight:600;fill:#1f2328}.big{font-size:28px;font-weight:700;fill:#0969da}.value{font-weight:600;fill:#1f2328}</style>
 <rect x="0.5" y="0.5" width="419" height="169" rx="8" fill="#ffffff" stroke="#d0d7de"/>
 <text class="title" x="20" y="30">GitHub overview</text>
-<text x="20" y="64">Contributions, last 12 months</text><text class="value" x="400" y="64" text-anchor="end">130</text>
+<text x="20" y="64">Contributions, last 12 months</text><text class="value" x="400" y="64" text-anchor="end">132</text>
 <text x="20" y="92">Public pull requests opened</text><text class="value" x="400" y="92" text-anchor="end">27</text>
-<text x="20" y="120">Own public repositories</text><text class="value" x="400" y="120" text-anchor="end">13</text>
+<text x="20" y="120">Own public repositories</text><text class="value" x="400" y="120" text-anchor="end">14</text>
 <text x="20" y="148">Recently contributed to</text><text class="value" x="400" y="148" text-anchor="end">8 repositories</text>
 </svg>
