@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="345" height="200" viewBox="0 0 345 200" role="img" aria-label="Top Languages by Commit">
+<style>text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Ubuntu,Helvetica,Arial,sans-serif;font-size:13px;fill:#38bdae}.title{font-size:20px;fill:#70a5fd}.big{font-size:28px;font-weight:700;fill:#70a5fd}.body{fill:#a9b1d6}.small{font-size:11px}</style>
+<rect width="345" height="200" rx="6" fill="#1a1b27"/>
+<text class="title" x="28" y="38">Top Languages by Commit</text>
+<rect x="28" y="59" width="13" height="13" fill="#3572A5"/><text x="48" y="70">Python 68%</text>
+<rect x="28" y="82" width="13" height="13" fill="#00B4AB"/><text x="48" y="93">Dart 14%</text>
+<rect x="28" y="105" width="13" height="13" fill="#f1e05a"/><text x="48" y="116">JavaScript 13%</text>
+<rect x="28" y="128" width="13" height="13" fill="#3178c6"/><text x="48" y="139">TypeScript 4%</text>
+<circle cx="258" cy="108" r="44" fill="none" stroke="#3572A5" stroke-width="22" stroke-dasharray="189.16 87.30" stroke-dashoffset="0.00" transform="rotate(-90 258 108)"/>
+<circle cx="258" cy="108" r="44" fill="none" stroke="#00B4AB" stroke-width="22" stroke-dasharray="40.01 236.45" stroke-dashoffset="-189.16" transform="rotate(-90 258 108)"/>
+<circle cx="258" cy="108" r="44" fill="none" stroke="#f1e05a" stroke-width="22" stroke-dasharray="36.38 240.08" stroke-dashoffset="-229.17" transform="rotate(-90 258 108)"/>
+<circle cx="258" cy="108" r="44" fill="none" stroke="#3178c6" stroke-width="22" stroke-dasharray="10.91 265.55" stroke-dashoffset="-265.55" transform="rotate(-90 258 108)"/>
+<text class="small body" x="28" y="186">Python includes Jupyter notebooks</text>
+</svg>

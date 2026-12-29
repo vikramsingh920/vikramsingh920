@@ -6,7 +6,8 @@
 | --- | --- |
 | `README.md` | The profile page. It must sit at the root of the repository `vikramsingh920/vikramsingh920`. |
 | `assets/stats/` | Statistics cards, generated. Do not edit by hand. |
-| `assets/typing-*.svg` | Typing animation, built by `scripts/build-assets.mjs`. |
+| `assets/icons/`, `assets/projects/`, `assets/typing-*.svg` | Icons, project cards and typing animation, built by `scripts/build-assets.mjs`. |
+| `scripts/theme.mjs` | Card colours. Change them here, then run both scripts. |
 | `scripts/generate-stats.mjs` | Builds the statistics cards from the GitHub API. |
 | `.github/workflows/stats.yml` | Runs that script every day. |
 
@@ -42,14 +43,16 @@ node scripts/generate-stats.mjs
 
 ## Common updates
 
-**Add or replace a featured project.** Edit one `<td>` block under "Featured projects". Keep two per `<tr>`. Add a live link only if the demo works.
+**Add or replace a featured project.** Edit `projects` in `scripts/build-assets.mjs`, run `node scripts/build-assets.mjs`, then update the matching link under Featured Projects in `README.md`. Add a live demo only if it works.
 
 **Change the typing titles.** Edit `titles` at the top of `scripts/build-assets.mjs` and run `node scripts/build-assets.mjs`.
 
-**Add a technology.** Copy a badge in the Tech Stack section of `README.md` and change the label, colour and `logo` name (from simpleicons.org).
+**Add a technology.** Add it to `skillIcons` in `scripts/build-assets.mjs` (names are listed at skillicons.dev), run the script, then copy an `<img>` line in the Tech Stack section of `README.md`.
 
-**Add a portfolio link.** When the site is ready, add `· [Portfolio](https://vikramsingh920.github.io)` or a matching badge under Socials in `README.md`.
+**Change the email on the overview card.** Edit `email` at the top of `scripts/generate-stats.mjs`.
+
+**Add a portfolio link.** When the site is ready, add `· [Portfolio](https://vikramsingh920.github.io)` under Connect With Me in `README.md`.
 
 ## Optional features left out
 
-A contribution snake, trophy row, quote card and activity feed were skipped to keep the page short and free of services that can fail. GitHub already shows achievements in the profile sidebar. The view counter comes from komarev.com.
+A contribution snake, trophy row, quote card and activity feed were skipped to keep the page short and free of services that can fail. GitHub already shows achievements in the profile sidebar. The view counter comes from komarev.com and the followers badge from shields.io; everything else is stored in this repository.

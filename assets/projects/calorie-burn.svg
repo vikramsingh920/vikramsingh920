@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="150" viewBox="0 0 400 150" role="img" aria-label="Calorie Burn Predictor: Estimates calories burned during exercise with a Random Forest model and a web dashboard.">
+<style>text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Ubuntu,Helvetica,Arial,sans-serif;font-size:13px;fill:#38bdae}.title{font-size:20px;fill:#70a5fd}.big{font-size:28px;font-weight:700;fill:#70a5fd}.body{fill:#a9b1d6}.small{font-size:11px}</style>
+<rect width="400" height="150" rx="6" fill="#1a1b27"/>
+<text class="title" x="24" y="38" style="font-size:17px;font-weight:600">Calorie Burn Predictor</text>
+<text class="body" x="24" y="68">Estimates calories burned during exercise with</text>
+<text class="body" x="24" y="88">a Random Forest model and a web dashboard.</text>
+<circle cx="30" cy="122" r="6" fill="#3572A5"/><text x="42" y="127">Python</text>
+<circle cx="145" cy="122" r="6" fill="#009688"/><text x="157" y="127">FastAPI</text>
+<circle cx="260" cy="122" r="6" fill="#61DAFB"/><text x="272" y="127">React</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="150" viewBox="0 0 400 150" role="img" aria-label="RunTrack: Android running tracker with GPS, splits, best times and streaks. Data stays on the phone.">
+<style>text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Ubuntu,Helvetica,Arial,sans-serif;font-size:13px;fill:#38bdae}.title{font-size:20px;fill:#70a5fd}.big{font-size:28px;font-weight:700;fill:#70a5fd}.body{fill:#a9b1d6}.small{font-size:11px}</style>
+<rect width="400" height="150" rx="6" fill="#1a1b27"/>
+<text class="title" x="24" y="38" style="font-size:17px;font-weight:600">RunTrack</text>
+<text class="body" x="24" y="68">Android running tracker with GPS, splits, best</text>
+<text class="body" x="24" y="88">times and streaks. Data stays on the phone.</text>
+<circle cx="30" cy="122" r="6" fill="#00B4AB"/><text x="42" y="127">Dart</text>
+<circle cx="145" cy="122" r="6" fill="#A97BFF"/><text x="157" y="127">Kotlin</text>
+<circle cx="260" cy="122" r="6" fill="#0F80CC"/><text x="272" y="127">SQLite</text>
+</svg>

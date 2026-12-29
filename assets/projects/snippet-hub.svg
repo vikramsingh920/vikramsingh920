@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="150" viewBox="0 0 400 150" role="img" aria-label="Snippet Hub: Save, organise and share code snippets, with sign-in and persistent storage.">
+<style>text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Ubuntu,Helvetica,Arial,sans-serif;font-size:13px;fill:#38bdae}.title{font-size:20px;fill:#70a5fd}.big{font-size:28px;font-weight:700;fill:#70a5fd}.body{fill:#a9b1d6}.small{font-size:11px}</style>
+<rect width="400" height="150" rx="6" fill="#1a1b27"/>
+<text class="title" x="24" y="38" style="font-size:17px;font-weight:600">Snippet Hub</text>
+<text class="body" x="24" y="68">Save, organise and share code snippets, with</text>
+<text class="body" x="24" y="88">sign-in and persistent storage.</text>
+<circle cx="30" cy="122" r="6" fill="#61DAFB"/><text x="42" y="127">React</text>
+<circle cx="145" cy="122" r="6" fill="#a9b1d6"/><text x="157" y="127">Express</text>
+<circle cx="260" cy="122" r="6" fill="#47A248"/><text x="272" y="127">MongoDB</text>
+</svg>

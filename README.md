@@ -1,95 +1,114 @@
-# 👋 Hey, I'm Rachit Vikram Singh
+<h1 align="center">Hey 👋, I'm Rachit Vikram Singh</h1>
 
-Full-stack developer and AI/ML enthusiast, studying B.Tech at IIT (BHU), Varanasi.
+<h3 align="center">Full Stack Developer • AI/ML Enthusiast • Open Source</h3>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg">
-  <img src="assets/typing-light.svg" width="600" alt="Full-Stack Developer, Open-Source Contributor, AI/ML Enthusiast, Software Developer">
-</picture>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=vikramsingh920&label=Profile%20Views&color=0969da&style=flat" alt="Profile views">
+  <a href="https://github.com/vikramsingh920?tab=followers"><img src="https://img.shields.io/github/followers/vikramsingh920?label=Followers&style=flat&color=0969da" alt="Followers"></a>
+</p>
 
-## 💫 About Me
-
-- 🔭 Currently working on AI/ML and full-stack projects
-- 🌱 Learning deep learning and software engineering fundamentals
-- 🤝 Interested in open source and developer tools
-- 🎯 Goals: Google Summer of Code 2027 and an AI/ML or software development internship
-
-## 🌐 Socials
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rachit-vikram-singh-411098324/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rachitvikramsingh@gmail.com)
-
-## 💻 Tech Stack
-
-**Languages**<br>
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-
-**Also familiar with**<br>
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-
-**Frontend and backend**<br>
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-**AI / ML**<br>
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-
-**Tools**<br>
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/vikramsingh920/industrial-predictive-maintenance">Industrial Predictive Maintenance</a></h3>
-<p>Predicts machine failure risk from sensor readings and explains each prediction with SHAP. On a held-out test set of the synthetic AI4I 2020 data: PR-AUC 0.877, recall 0.868.</p>
-<p><sub>Python · scikit-learn · SHAP · Streamlit</sub></p>
-<p><a href="https://github.com/vikramsingh920/industrial-predictive-maintenance">Code</a> · <a href="https://i-p-mabc123.streamlit.app/">Live demo</a> <sub>(may take a minute to wake)</sub></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/vikramsingh920/runtrack">RunTrack</a></h3>
-<p>Android running tracker that records GPS runs with the screen locked and turns them into splits, best times and streaks. No account or server: data stays on the phone.</p>
-<p><sub>Flutter · Dart · Kotlin · SQLite</sub></p>
-<p><a href="https://github.com/vikramsingh920/runtrack">Code</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/vikramsingh920/Calorie-Burn-Prediction">Calorie Burn Predictor</a></h3>
-<p>Estimates calories burned during exercise from body and session measurements, with a Random Forest model behind a web dashboard.</p>
-<p><sub>scikit-learn · FastAPI · React · Vite</sub></p>
-<p><a href="https://github.com/vikramsingh920/Calorie-Burn-Prediction">Code</a> · <a href="https://calorie-burn-prediction-kappa.vercel.app">Live demo</a></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/vikramsingh920/snippet-hub">Snippet Hub</a></h3>
-<p>Save, organise and share code snippets, with sign-in and persistent storage.</p>
-<p><sub>React · Express · MongoDB · Firebase Auth</sub></p>
-<p><a href="https://github.com/vikramsingh920/snippet-hub">Code</a> · <a href="https://snippet-hub-ten.vercel.app">Live demo</a></p>
-</td>
-</tr>
-</table>
-
-More: [email spam classifier](https://github.com/vikramsingh920/Email-spam-Classifier) · [machine learning notebooks](https://github.com/vikramsingh920/machine-learning) · [all repositories](https://github.com/vikramsingh920?tab=repositories)
-
-## 📊 GitHub Stats
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats/overview-dark.svg">
-  <img src="assets/stats/overview-light.svg" width="420" alt="GitHub overview">
-</picture><br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats/streak-dark.svg">
-  <img src="assets/stats/streak-light.svg" width="420" alt="Current and longest contribution streak">
-</picture><br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats/languages-dark.svg">
-  <img src="assets/stats/languages-light.svg" width="420" alt="Most used languages in my repositories">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats/graph-dark.svg">
-  <img src="assets/stats/graph-light.svg" width="850" alt="Contribution graph for the last 12 months">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg">
+    <img src="assets/typing-light.svg" width="600" alt="Full-Stack Developer, Open-Source Contributor, AI/ML Enthusiast, Software Developer">
+  </picture>
+</p>
 
 ---
 
-![Profile views](https://komarev.com/ghpvc/?username=vikramsingh920&label=Profile%20views&color=0969da&style=flat)
+## 👨‍💻 About Me
+
+I'm a B.Tech student at IIT (BHU), Varanasi who enjoys building full-stack and machine learning applications and learning how good software is made.
+
+- 🔭 Currently working on [**Industrial Predictive Maintenance**](https://github.com/vikramsingh920/industrial-predictive-maintenance)
+- 🚀 Building [**RunTrack**](https://github.com/vikramsingh920/runtrack), an Android running tracker
+- 💻 Interested in **Full Stack Development, AI/ML, Deep Learning & Open Source**
+- 🌱 Learning **deep learning and software engineering fundamentals**
+- 🎯 Aiming for **Google Summer of Code 2027**
+- 🤝 Open to **AI/ML and software development internships**
+
+---
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="assets/icons/python.svg" width="48" height="48" alt="Python" title="Python">
+  <img src="assets/icons/javascript.svg" width="48" height="48" alt="JavaScript" title="JavaScript">
+  <img src="assets/icons/typescript.svg" width="48" height="48" alt="TypeScript" title="TypeScript">
+  <img src="assets/icons/dart.svg" width="48" height="48" alt="Dart" title="Dart">
+  <img src="assets/icons/cplusplus.svg" width="48" height="48" alt="C++" title="C++">
+  <img src="assets/icons/go.svg" width="48" height="48" alt="Go" title="Go">
+  <img src="assets/icons/react.svg" width="48" height="48" alt="React" title="React">
+  <img src="assets/icons/vite.svg" width="48" height="48" alt="Vite" title="Vite">
+  <img src="assets/icons/tailwind.svg" width="48" height="48" alt="Tailwind CSS" title="Tailwind CSS">
+  <img src="assets/icons/nodejs.svg" width="48" height="48" alt="Node.js" title="Node.js">
+  <img src="assets/icons/express.svg" width="48" height="48" alt="Express.js" title="Express.js">
+  <br>
+  <img src="assets/icons/fastapi.svg" width="48" height="48" alt="FastAPI" title="FastAPI">
+  <img src="assets/icons/mongodb.svg" width="48" height="48" alt="MongoDB" title="MongoDB">
+  <img src="assets/icons/numpy.svg" width="48" height="48" alt="NumPy" title="NumPy">
+  <img src="assets/icons/pandas.svg" width="48" height="48" alt="Pandas" title="Pandas">
+  <img src="assets/icons/scikitlearn.svg" width="48" height="48" alt="Scikit-learn" title="Scikit-learn">
+  <img src="assets/icons/matplotlib.svg" width="48" height="48" alt="Matplotlib" title="Matplotlib">
+  <img src="assets/icons/git.svg" width="48" height="48" alt="Git" title="Git">
+  <img src="assets/icons/github.svg" width="48" height="48" alt="GitHub" title="GitHub">
+  <img src="assets/icons/docker.svg" width="48" height="48" alt="Docker" title="Docker">
+  <img src="assets/icons/linux.svg" width="48" height="48" alt="Linux" title="Linux">
+</p>
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img src="assets/stats/streak.svg" width="500" alt="Total contributions, current streak and longest streak">
+</p>
+
+---
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="assets/stats/activity.svg" width="850" alt="Contributions per day over the last 31 days">
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+<p align="center">
+  <a href="https://github.com/vikramsingh920/industrial-predictive-maintenance"><img src="assets/projects/predictive-maintenance.svg" width="400" alt="Industrial Predictive Maintenance: predicts machine failure risk from sensor readings. Python, scikit-learn, Streamlit"></a>
+  <a href="https://github.com/vikramsingh920/runtrack"><img src="assets/projects/runtrack.svg" width="400" alt="RunTrack: Android running tracker with GPS, splits, best times and streaks. Dart, Kotlin, SQLite"></a>
+  <a href="https://github.com/vikramsingh920/Calorie-Burn-Prediction"><img src="assets/projects/calorie-burn.svg" width="400" alt="Calorie Burn Predictor: estimates calories burned during exercise. Python, FastAPI, React"></a>
+  <a href="https://github.com/vikramsingh920/snippet-hub"><img src="assets/projects/snippet-hub.svg" width="400" alt="Snippet Hub: save, organise and share code snippets. React, Express, MongoDB"></a>
+</p>
+
+<p align="center">
+  <b>Live demos:</b>
+  <a href="https://i-p-mabc123.streamlit.app/">Predictive Maintenance</a> •
+  <a href="https://calorie-burn-prediction-kappa.vercel.app">Calorie Burn</a> •
+  <a href="https://snippet-hub-ten.vercel.app">Snippet Hub</a>
+</p>
+
+---
+
+## 📌 GitHub Overview
+
+<p align="center">
+  <img src="assets/stats/overview.svg" width="700" alt="GitHub overview with contributions per month">
+  <br>
+  <img src="assets/stats/languages-repo.svg" width="345" alt="Top languages by repository">
+  <img src="assets/stats/languages-commit.svg" width="345" alt="Top languages by commit">
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/rachit-vikram-singh-411098324/"><img src="assets/icons/linkedin.svg" width="48" height="48" alt="LinkedIn" title="LinkedIn"></a>
+  <a href="mailto:rachitvikramsingh@gmail.com"><img src="assets/icons/gmail.svg" width="48" height="48" alt="Email" title="Email"></a>
+  <a href="https://github.com/vikramsingh920"><img src="assets/icons/github.svg" width="48" height="48" alt="GitHub" title="GitHub"></a>
+</p>
+
+<p align="center"><b>Let's build something useful together.</b></p>
