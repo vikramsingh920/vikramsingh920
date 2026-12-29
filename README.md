@@ -20,10 +20,10 @@
 
 I'm a B.Tech student at IIT (BHU), Varanasi who enjoys building full-stack and machine learning applications and learning how good software is made.
 
-
-- 💻 Interested in **Full Stack Development, AI/ML, Deep Learning & Open Source**
+- 🎓 Undergraduate at **IIT (BHU) Varanasi**
+- 🤖 Interested in making **ML models and mobile applications**
+- 🚀 Interested in **open-source development**
 - 🌱 Learning **deep learning and software engineering fundamentals**
-
 
 ---
 
