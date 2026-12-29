@@ -13,9 +13,10 @@ const themes = {
            levels: ['#161b22', '#0e4429', '#006d32', '#26a641', '#39d353'] },
 };
 
-const query = `query($login: String!, $prSearch: String!) {
+const query = `query($login: String!) {
   user(login: $login) {
     contributionsCollection {
+      totalCommitContributions
       contributionCalendar {
         totalContributions
         weeks { contributionDays { date weekday contributionCount contributionLevel } }
@@ -27,7 +28,6 @@ const query = `query($login: String!, $prSearch: String!) {
     }
     repositoriesContributedTo(privacy: PUBLIC, contributionTypes: [COMMIT, PULL_REQUEST]) { totalCount }
   }
-  pullRequests: search(query: $prSearch, type: ISSUE) { issueCount }
 }`;
 
 async function fetchData() {
@@ -35,7 +35,7 @@ async function fetchData() {
   const res = await fetch('https://api.github.com/graphql', {
     method: 'POST',
     headers: { Authorization: `bearer ${token}`, 'User-Agent': 'profile-stats' },
-    body: JSON.stringify({ query, variables: { login, prSearch: `author:${login} is:pr is:public` } }),
+    body: JSON.stringify({ query, variables: { login } }),
     signal: AbortSignal.timeout(30_000),
   });
   const body = await res.json().catch(() => ({}));
@@ -60,10 +60,10 @@ ${body}
 }
 
 function overview(t, data) {
-  const { user, pullRequests } = data;
+  const { user } = data;
   const rows = [
     ['Contributions, last 12 months', user.contributionsCollection.contributionCalendar.totalContributions],
-    ['Public pull requests opened', pullRequests.issueCount],
+    ['Commits, last 12 months', user.contributionsCollection.totalCommitContributions],
     ['Own public repositories', user.repositories.totalCount],
     ['Recently contributed to', `${user.repositoriesContributedTo.totalCount} repositories`],
   ];

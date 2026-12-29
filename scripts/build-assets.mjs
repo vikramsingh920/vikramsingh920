@@ -1,22 +1,8 @@
-// Rebuilds the typing animation and the technology icons in assets/.
+// Rebuilds the typing animation in assets/.
 // Usage: node scripts/build-assets.mjs
-// Icons come from Devicon (MIT licence): https://github.com/devicons/devicon
 import { mkdir, writeFile } from 'node:fs/promises';
 
 const titles = ['Full-Stack Developer', 'Open-Source Contributor', 'AI/ML Enthusiast', 'Software Developer'];
-
-const icons = {
-  python: 'python/python-original', javascript: 'javascript/javascript-original',
-  typescript: 'typescript/typescript-original', dart: 'dart/dart-original',
-  go: 'go/go-original', cplusplus: 'cplusplus/cplusplus-original',
-  react: 'react/react-original', vite: 'vitejs/vitejs-original',
-  tailwind: 'tailwindcss/tailwindcss-original', nodejs: 'nodejs/nodejs-original',
-  express: 'express/express-original', fastapi: 'fastapi/fastapi-original',
-  mongodb: 'mongodb/mongodb-original', numpy: 'numpy/numpy-original',
-  pandas: 'pandas/pandas-original', scikitlearn: 'scikitlearn/scikitlearn-original',
-  matplotlib: 'matplotlib/matplotlib-original', git: 'git/git-original',
-  github: 'github/github-original', docker: 'docker/docker-original', linux: 'linux/linux-original',
-};
 
 function typing(color) {
   const width = 600, char = 13.2, seconds = 3.2;
@@ -45,27 +31,9 @@ ${frames}
 `;
 }
 
-// Each icon sits on a light tile so dark logos stay visible on a dark page.
-const tile = (svg) => `<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
-<rect x="0.5" y="0.5" width="47" height="47" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
-<image x="8" y="8" width="32" height="32" href="data:image/svg+xml;base64,${Buffer.from(svg).toString('base64')}"/>
-</svg>
-`;
-
-await mkdir(new URL('../assets/icons/', import.meta.url), { recursive: true });
+await mkdir(new URL('../assets/', import.meta.url), { recursive: true });
 const save = (path, text) => writeFile(new URL(`../assets/${path}`, import.meta.url), text);
 
 await save('typing-light.svg', typing('#0969da'));
 await save('typing-dark.svg', typing('#4493f8'));
-const base = 'https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0';
-await Promise.all(Object.entries(icons).map(async ([name, path]) => {
-  const res = await fetch(`${base}/icons/${path}.svg`, { signal: AbortSignal.timeout(20_000) });
-  if (!res.ok) throw new Error(`${name}: HTTP ${res.status}`);
-  const svg = await res.text();
-  if (/<script|\son\w+=/i.test(svg)) throw new Error(`${name}: unexpected script in SVG`);
-  await save(`icons/${name}.svg`, tile(svg));
-}));
-const licence = await fetch(`${base}/LICENSE`, { signal: AbortSignal.timeout(20_000) });
-if (!licence.ok) throw new Error(`licence: HTTP ${licence.status}`);
-await save('icons/LICENSE-devicon.txt', await licence.text());
 console.log('Assets written');

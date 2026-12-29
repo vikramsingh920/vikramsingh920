@@ -6,7 +6,7 @@
 | --- | --- |
 | `README.md` | The profile page. It must sit at the root of the repository `vikramsingh920/vikramsingh920`. |
 | `assets/stats/` | Statistics cards, generated. Do not edit by hand. |
-| `assets/icons/`, `assets/typing-*.svg` | Icons and typing animation, built by `scripts/build-assets.mjs`. |
+| `assets/typing-*.svg` | Typing animation, built by `scripts/build-assets.mjs`. |
 | `scripts/generate-stats.mjs` | Builds the statistics cards from the GitHub API. |
 | `.github/workflows/stats.yml` | Runs that script every day. |
 
@@ -42,20 +42,14 @@ node scripts/generate-stats.mjs
 
 ## Common updates
 
-**A pull request is merged.** In `README.md`, delete its row from the open table, lower the count in `Open pull requests (7)`, and add a row to the merged table:
-
-```markdown
-|  | Short description of the change | [#123](https://github.com/OWNER/REPO/pull/123) | [`abc1234`](https://github.com/OWNER/REPO/commit/abc1234) |
-```
-
-Put the project name in the first column only on that project's first row.
-
 **Add or replace a featured project.** Edit one `<td>` block under "Featured projects". Keep two per `<tr>`. Add a live link only if the demo works.
 
-**Change the typing titles or add an icon.** Edit `titles` or `icons` at the top of `scripts/build-assets.mjs`, run `node scripts/build-assets.mjs`, and for a new icon add an `<img>` to the Tech stack table.
+**Change the typing titles.** Edit `titles` at the top of `scripts/build-assets.mjs` and run `node scripts/build-assets.mjs`.
 
-**Add a portfolio link.** When the site is ready, add `· [Portfolio](https://vikramsingh920.github.io)` to the link lines at the top and bottom of `README.md`.
+**Add a technology.** Copy a badge in the Tech Stack section of `README.md` and change the label, colour and `logo` name (from simpleicons.org).
+
+**Add a portfolio link.** When the site is ready, add `· [Portfolio](https://vikramsingh920.github.io)` or a matching badge under Socials in `README.md`.
 
 ## Optional features left out
 
-A contribution snake, view counter, trophy row and activity feed were skipped to keep the page short and free of third-party services that can fail. GitHub already shows achievements in the profile sidebar.
+A contribution snake, trophy row, quote card and activity feed were skipped to keep the page short and free of services that can fail. GitHub already shows achievements in the profile sidebar. The view counter comes from komarev.com.
